@@ -1,0 +1,46 @@
+# Local environments, credentials and caches
+.env
+.env.*
+.venv/
+.conda*/
+.cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+
+# Datasets, model weights and experiment outputs
+data/
+results/
+outputs/
+logs/
+runs/
+wandb/
+checkpoints/
+exports/
+reproduction/
+*.log
+*.out
+*.err
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.*
+*.gz
+*.7z
+*.mp3
+*.wav
+*.flac
+
+# Private research notes and temporary job scripts
+docs/*
+!docs/results-summary.md
