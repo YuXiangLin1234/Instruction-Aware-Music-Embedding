@@ -1,0 +1,5 @@
+# Extra packages for the zero-shot baselines (scripts/baselines, musim/), on top of requirements.txt.
+# WAVE-7B and IRIS-Embed need their own environments: see BASELINES.md.
+tqdm>=4.66
+huggingface_hub>=0.30
+nnAudio>=0.3       # used by MERT's remote code
